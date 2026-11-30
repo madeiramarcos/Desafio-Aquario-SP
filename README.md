@@ -68,4 +68,16 @@ Os resultados consolidados da auditoria operacional e estatística estão reunid
 - **Respostas Técnicas e Plano de Ação:** Respostas às questões do caso, recomendações à diretoria, cronograma de implementação e indicadores de acompanhamento.
 
 ---
+
+## 📊 Dashboard Executivo Interativo
+
+Para facilitar a consulta rápida dos indicadores e a exploração visual dos resultados da auditoria em formato web, foi desenvolvido o dashboard interativo em **[dashboard_aquario_sp.html](index.html)**:
+
+- **Visão Executiva (KPIs):** Cartões de destaque com taxas de inconformidade de oxigênio dissolvido e temperatura, correlações de visitação/receita e fatores veterinários.
+- **Diagnóstico Numérico Filtrável:** Tabelas interativas com ordenação e filtro por recinto (`TQ-01` a `TQ-04`) para faixas seguras, desvios e correlações de Pearson.
+- **Gráficos Interativos (Plotly.js):** Exploração dinâmica da matriz de correlação, regressão de Temperatura × Oxigênio, impacto de visitantes/ruído em dias comuns vs. feriados e boxplots de oxigênio por tanque.
+- **Respostas Técnicas e Plano de Ação:** Consulta estruturada das respostas às cinco questões do estudo, medidas recomendadas, cronograma de 90 dias, indicadores de acompanhamento e impressão/exportação em PDF.
+
+---
+
 *DISCLAIMER: A formatação dos gráficos foi auxiliada por ferramentas de IA dentro do ambiente do colab*
