@@ -9,8 +9,8 @@
 | :--- | :--- |
 | **Equipe de analistas** | Alvaro, Diogo, Leandro S1, Marcus M1, Pablo H, Lucilene, Silvana T, Lucas A2 |
 | **Módulo / disciplina** | Ciência de Dados com Python, Pandas e Estatística Aplicada |
-| **Orientador / docente** | Prof. Luyz Chiavini (conforme modelo) |
-| **Data de entrega** | 27/11/2026 \| Versão 1.0 |
+| **Orientador / docente** | Prof. Luyz Chiavini |
+| **Data de entrega** | 30/11/2026 \| Versão 1.0 |
 
 ---
 
