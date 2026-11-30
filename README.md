@@ -71,7 +71,7 @@ Os resultados consolidados da auditoria operacional e estatística estão reunid
 
 ## 📊 Dashboard Executivo Interativo
 
-Para facilitar a consulta rápida dos indicadores e a exploração visual dos resultados da auditoria em formato web, foi desenvolvido o dashboard interativo em **[dashboard_aquario_sp.html](index.html)**:
+Para facilitar a consulta rápida dos indicadores e a exploração visual dos resultados da auditoria em formato web, foi desenvolvido o dashboard interativo em **[Dashboard Interativo]([index.html](https://madeiramarcos.github.io/Desafio-Aquario-SP/))**:
 
 - **Visão Executiva (KPIs):** Cartões de destaque com taxas de inconformidade de oxigênio dissolvido e temperatura, correlações de visitação/receita e fatores veterinários.
 - **Diagnóstico Numérico Filtrável:** Tabelas interativas com ordenação e filtro por recinto (`TQ-01` a `TQ-04`) para faixas seguras, desvios e correlações de Pearson.
