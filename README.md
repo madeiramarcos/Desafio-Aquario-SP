@@ -39,7 +39,5 @@ O objetivo principal deste projeto é cruzar dados operacionais de visitação e
    - Gráficos de eixos duplos (Barra + Linha) relacionando média de público e poluição sonora em decibéis por dia útil e feriados.
    - Boxplots interativos customizados com Plotly exibindo faixas de distribuição de Oxigênio Dissolvido por tanque e linhas de limite de segurança (`shapes` dinâmicos com anotações de valores).
 
-### DISCLAIMER: A formatação dos gráficos foi auxiliada por ferramentas de IA dentro do ambiente do colab
-
 ---
-*Análises desenvolvidas para apoiar decisões de engenharia clínica e biológica com base no simulador AquaSys.*
+*DISCLAIMER: A formatação dos gráficos foi auxiliada por ferramentas de IA dentro do ambiente do colab*
