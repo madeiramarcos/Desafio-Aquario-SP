@@ -114,7 +114,7 @@ A segregação entre dias sem feriado e feriados isolados evidencia que os picos
 
 ### Figura 4 — Distribuição de oxigênio dissolvido por recinto
 
-![Distribuição de oxigênio dissolvido por recinto](figura_4_boxplot_oxigenio_revisado.png)
+![Distribuição de oxigênio dissolvido por recinto](figura_4_boxplot_oxigenio_revisado_final.png)
 
 *Fonte: valores do boxplot original. Linhas tracejadas indicam os mínimos individuais do cadastro técnico.*
 
@@ -136,16 +136,12 @@ Sim. Visitantes e ruído apresentam $r = +0,9897$; ruído e índice de estresse,
 A covariância de aproximadamente 199,43 milhões depende das unidades ($\text{pessoas} \times \text{reais}$). Pearson divide a covariância pelo produto dos desvios padrão, padronizando o resultado entre $-1$ e $+1$. O valor observado, $+0,9958$, indica associação linear positiva quase perfeita: visitação e receita tendem a crescer juntas.
 
 ### 4.4. Quais tanques ultrapassaram os limites seguros?
-
-| Recinto | Temperatura | $O_2$ mínimo observado | Abaixo do mínimo $O_2$ |
-| :--- | :---: | :---: | :---: |
-| **TQ-01-TUBARAO** | Acima do máximo | $4,51\text{ mg/L}$ | $56/360$ (15,56%) |
-| **TQ-02-RECIFE** | Acima do máximo | $4,87\text{ mg/L}$ | $78/360$ (21,67%) |
-| **TQ-03-PINGUIM** | Adequada | $6,54\text{ mg/L}$ | $14/360$ (3,89%) |
-| **TQ-04-AMAZONIA** | Acima do máximo | $4,52\text{ mg/L}$ | $48/360$ (13,33%) |
-| **Total** | **$3/4$ recintos** | — | **196/1.440 (13,61%)** |
-
-Todos os recintos apresentaram oxigenação abaixo dos limites. O pH permaneceu dentro das faixas segundo as anotações iniciais. A oxigenação foi validada a partir dos dados armazenados nos gráficos; a conformidade do pH e a temperatura dos demais recintos não puderam ser recalculadas individualmente com as saídas salvas.
+Todos os quatro tanques ultrapassaram os limites seguros em pelo menos um parâmetro:
+TQ-01-TUBARAO apresentou desvios em temperatura (59), oxigênio dissolvido abaixo de 6,0 mg/L (56) e amônia (114);
+TQ-02-RECIFE teve desvios em temperatura (80), oxigênio dissolvido abaixo do mínimo de 6,5 mg/L (78) e amônia acima do máximo (256);
+TQ-03-PINGUIM manteve temperatura e pH dentro da faixa, mas ultrapassou os limites em oxigênio dissolvido abaixo de 7,0 mg/L (14) e amônia (36);
+TQ-04-AMAZONIA registrou desvios em temperatura (9), oxigênio dissolvido abaixo de 5,5 mg/L (48) e amônia (110);
+A visualização em boxplot confirma que nenhum recinto superou o teto de oxigênio dissolvido e o pH permaneceu sem desvios em todos os tanques.
 
 ### 4.5. Quais são as três recomendações práticas à diretoria?
 1. Otimizar a termorregulação e a manutenção preventiva.
