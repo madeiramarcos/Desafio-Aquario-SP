@@ -114,7 +114,7 @@ A segregação entre dias sem feriado e feriados isolados evidencia que os picos
 
 ### Figura 4 — Distribuição de oxigênio dissolvido por recinto
 
-![Distribuição de oxigênio dissolvido por recinto](figura_4_boxplot_oxigenio.png)
+![Distribuição de oxigênio dissolvido por recinto](figura_4_boxplot_oxigenio_revisado.png)
 
 *Fonte: valores do boxplot original. Linhas tracejadas indicam os mínimos individuais do cadastro técnico.*
 
