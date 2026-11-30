@@ -1,6 +1,6 @@
 # Monitoramento e Diagnóstico Estatístico - Aquário Municipal de SP
 
-Neste repositório está contido um notebook python e suas análises são resultados de uma atividade prática baseada em uma **simulação de intranet operacional** do Aquário Municipal de São Paulo, disponível em:
+Neste repositório está contido um notebook Python e suas análises são resultados de uma atividade prática desenvolvida a partir do repositório base **[case-aquario-dados](https://github.com/ChiaviniK/case-aquario-dados)**, que simula uma **intranet operacional** do Aquário Municipal de São Paulo, disponível em:
 🔗 [AquaSys 2.0](https://chiavinik.github.io/case-aquario-dados/intranet.html)
 
 ### 🖥️ Interface do Sistema (AquaSys 2.0)
@@ -19,6 +19,13 @@ O objetivo principal deste projeto é cruzar dados operacionais de visitação e
 - **NumPy** (lógica matemática vetorial)
 - **Plotly** (gráficos interativos e dinâmicos)
 - **Seaborn & Matplotlib** (visualização de matrizes estatísticas)
+
+## 📓 Notebook de Análise (Google Colab)
+
+Todo o código-fonte, tratamento dos dados, cálculos estatísticos e visualizações interativas podem ser acessados e executados diretamente no notebook do projeto:
+
+- 🔗 **[Abrir Notebook no Google Colab](Desafio_Aquario_SP.ipynb)**
+- **Conteúdo do Notebook:** Extração e limpeza das bases operacionais, verificação de limites biológicos por recinto, matrizes de correlação, regressões lineares e geração dos gráficos analíticos.
 
 ## 🚀 O que foi desenvolvido neste Notebook
 
