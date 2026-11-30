@@ -126,8 +126,8 @@ O boxplot permite comparar as distribuições entre ambientes, respeitando os li
 
 ## 4. Respostas Técnicas às Cinco Questões do Caso
 
-### 4.1. Qual o coeficiente entre temperatura e oxigênio dissolvido? Por que isso ocorre fisicamente?
-O coeficiente de Pearson é $-0,79$ no conjunto dos quatro recintos e $-0,93$ no tanque dos tubarões. O aumento da temperatura reduz a solubilidade do oxigênio na água em equilíbrio. Temperaturas mais altas também podem elevar a demanda metabólica de espécies aquáticas, agravando o risco de hipóxia. Os dois coeficientes correspondem a escopos distintos da análise.
+### 4.1. Qual o coeficiente de correlação entre Temperatura e Oxigênio Dissolvido? Por que isso ocorre fisicamente?
+A correlação entre Temperatura e Oxigênio Dissolvido é $r = -0,79$ no conjunto dos quatro recintos e $r = -0,93$ no tanque dos tubarões. O aumento da temperatura reduz a solubilidade do oxigênio na água em equilíbrio. Temperaturas mais altas também podem elevar a demanda metabólica de espécies aquáticas, agravando o risco de hipóxia. Os dois coeficientes correspondem a escopos distintos da análise.
 
 ### 4.2. Existe correlação entre visitantes e ruído? Como o ruído se relaciona com o estresse?
 Sim. Visitantes e ruído apresentam $r = +0,9897$; ruído e índice de estresse, $r = +0,59$ nos 208 registros veterinários. Estímulos sonoros e vibrações podem alterar o comportamento e a alimentação dos animais. Os resultados sustentam medidas de controle acústico, sem comprovar que o ruído seja a única causa do estresse.
@@ -137,10 +137,10 @@ A covariância de aproximadamente 199,43 milhões depende das unidades ($\text{p
 
 ### 4.4. Quais tanques ultrapassaram os limites seguros?
 Todos os quatro tanques ultrapassaram os limites seguros em pelo menos um parâmetro:
-TQ-01-TUBARAO apresentou desvios em temperatura (59), oxigênio dissolvido abaixo de 6,0 mg/L (56) e amônia (114);
-TQ-02-RECIFE teve desvios em temperatura (80), oxigênio dissolvido abaixo do mínimo de 6,5 mg/L (78) e amônia acima do máximo (256);
-TQ-03-PINGUIM manteve temperatura e pH dentro da faixa, mas ultrapassou os limites em oxigênio dissolvido abaixo de 7,0 mg/L (14) e amônia (36);
-TQ-04-AMAZONIA registrou desvios em temperatura (9), oxigênio dissolvido abaixo de 5,5 mg/L (48) e amônia (110);
+1. TQ-01-TUBARAO apresentou desvios em temperatura (59), oxigênio dissolvido abaixo de 6,0 mg/L (56) e amônia (114);
+2. TQ-02-RECIFE teve desvios em temperatura (80), oxigênio dissolvido abaixo do mínimo de 6,5 mg/L (78) e amônia acima do máximo (256);
+3. TQ-03-PINGUIM manteve temperatura e pH dentro da faixa, mas ultrapassou os limites em oxigênio dissolvido abaixo de 7,0 mg/L (14) e amônia (36);
+4. TQ-04-AMAZONIA registrou desvios em temperatura (9), oxigênio dissolvido abaixo de 5,5 mg/L (48) e amônia (110);
 A visualização em boxplot confirma que nenhum recinto superou o teto de oxigênio dissolvido e o pH permaneceu sem desvios em todos os tanques.
 
 ### 4.5. Quais são as três recomendações práticas à diretoria?
