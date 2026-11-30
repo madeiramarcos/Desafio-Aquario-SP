@@ -9,6 +9,8 @@ A análise investiga as relações entre temperatura da água, oxigênio dissolv
 
 > **Importante:** esta é uma simulação didática. Não se trata de auditoria realizada para um aquário real.
 
+---
+
 ### 🖥️ Interface do Sistema (AquaSys 2.0)
 Para contextualização do ambiente operacional simulado, a tela inicial da intranet corporativa utilizada como base para este projeto está ilustrada abaixo:
 
@@ -37,7 +39,7 @@ Todo o código-fonte, tratamento dos dados, cálculos estatísticos e visualiza�
 - 🔗 **[Visualizar o notebook neste repositório](Desafio_Aquario_SP.ipynb)**
 - **Conteúdo do Notebook:** Extração e limpeza das bases operacionais, verificação de limites biológicos por recinto, matrizes de correlação, regressões lineares e geração dos gráficos analíticos.
 
-## 🚀 O que foi desenvolvido neste Notebook
+## 🚀 O que foi desenvolvido no Notebook Python
 
 1. **Engenharia e Preparação de Dados:**
   - Importação automatizada de dados operacionais e de visitação via fontes remotas do ecossistema da intranet simulada.
