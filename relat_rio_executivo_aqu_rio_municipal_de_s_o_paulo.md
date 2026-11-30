@@ -84,7 +84,7 @@ As médias gerais combinam biomas distintos e não devem ser utilizadas como lim
 
 ### Figura 1 — Matriz de correlação: tanque dos tubarões
 
-![Matriz de Correlação - Tanque: TQ-01-TUBARAO](E:\Documents\GenerationBrazil\Canvas\Desafio - Aquario Municipal SP\figura_1_matriz_correlacao.png)
+![Matriz de Correlação - Tanque: TQ-01-TUBARAO](figura_1_matriz_correlacao.png)
 
 *Fonte: gráfico original renderizado no notebook (Seaborn).*
 
@@ -94,7 +94,7 @@ A matriz evidencia uma forte associação inversa entre temperatura e oxigênio 
 
 ### Figura 2 — Temperatura $\times$ oxigênio: tanque dos tubarões
 
-![Temperatura x Oxigênio: tanque dos tubarões](E:\Documents\GenerationBrazil\Canvas\Desafio - Aquario Municipal SP\figura_2_temperatura_oxigenio.png)
+![Temperatura x Oxigênio: tanque dos tubarões](figura_2_temperatura_oxigenio.png)
 
 *Fonte: dados e linha de regressão OLS do gráfico Plotly armazenado no notebook.*
 
@@ -104,7 +104,7 @@ A tendência negativa acompanha 56 medições abaixo de $6,0\text{ mg/L}$ (15,56
 
 ### Figura 3 — Impacto de visitantes no ruído por dia (excluindo feriados) vs. feriados isolados
 
-![Impacto de Visitantes no Ruído por Dia (Excluindo Feriados) vs. Feriados Isolados](E:\Documents\GenerationBrazil\Canvas\Desafio - Aquario Municipal SP\figura_3_ruido_dia_barra_linha)
+![Impacto de Visitantes no Ruído por Dia (Excluindo Feriados) vs. Feriados Isolados](figura_3_ruido_dia_barra_linha.png)
 
 *Fonte: gráfico refinado do notebook segregando dias sem feriado e feriados isolados.*
 
@@ -114,7 +114,7 @@ A segregação entre dias sem feriado e feriados isolados evidencia que os picos
 
 ### Figura 4 — Distribuição de oxigênio dissolvido por recinto
 
-![Distribuição de oxigênio dissolvido por recinto](E:\Documents\GenerationBrazil\Canvas\Desafio - Aquario Municipal SP\figura_4_boxplot_oxigenio.png)
+![Distribuição de oxigênio dissolvido por recinto](figura_4_boxplot_oxigenio.png)
 
 *Fonte: valores do boxplot original. Linhas tracejadas indicam os mínimos individuais do cadastro técnico.*
 
