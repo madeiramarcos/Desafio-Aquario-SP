@@ -84,7 +84,7 @@ As médias gerais combinam biomas distintos e não devem ser utilizadas como lim
 
 ### Figura 1 — Matriz de correlação: tanque dos tubarões
 
-![Matriz de Correlação - Tanque: TQ-01-TUBARAO](figura_1_matriz_correlacao.png)
+![Matriz de Correlação - Tanque: TQ-01-TUBARAO](../figuras/figura_1_matriz_correlacao.png)
 
 *Fonte: gráfico original renderizado no notebook (Seaborn).*
 
@@ -94,7 +94,7 @@ A matriz evidencia uma forte associação inversa entre temperatura e oxigênio 
 
 ### Figura 2 — Temperatura $\times$ oxigênio: tanque dos tubarões
 
-![Temperatura x Oxigênio: tanque dos tubarões](figura_2_temperatura_oxigenio.png)
+![Temperatura x Oxigênio: tanque dos tubarões](../figuras/figura_2_temperatura_oxigenio.png)
 
 *Fonte: gráfico original renderizado no notebook (Plotly).*
 
@@ -104,7 +104,7 @@ A tendência negativa acompanha 56 medições abaixo de $6,0\text{ mg/L}$ (15,56
 
 ### Figura 3 — Impacto de visitantes no ruído por dia (excluindo feriados) vs. feriados isolados
 
-![Impacto de Visitantes no Ruído por Dia (Excluindo Feriados) vs. Feriados Isolados](figura_3_ruido_dia_barra_linha.png)
+![Impacto de Visitantes no Ruído por Dia (Excluindo Feriados) vs. Feriados Isolados](../figuras/figura_3_ruido_dia_barra_linha.png)
 
 *Fonte: gráfico original renderizado no notebook (Plotly).*
 
@@ -114,7 +114,7 @@ A segregação entre dias sem feriado e feriados isolados evidencia que os picos
 
 ### Figura 4 — Distribuição de oxigênio dissolvido por recinto
 
-![Distribuição de oxigênio dissolvido por recinto](figura_4_boxplot_oxigenio_revisado_final.png)
+![Distribuição de oxigênio dissolvido por recinto](../figuras/figura_4_boxplot_oxigenio_revisado_final.png)
 
 *Fonte: gráfico original renderizado no notebook (Plotly).*
 

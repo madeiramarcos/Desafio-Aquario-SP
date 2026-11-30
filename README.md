@@ -16,7 +16,7 @@ Para contextualização do ambiente operacional simulado, a tela inicial da intr
 **Usuário**: audit.dados  
 **Senha**: pandas2026  
 
-![Interface AquaSys 2.0](Aquasys2_tela_inicial.png)
+![Interface AquaSys 2.0](figuras/Aquasys2_tela_inicial.png)
 
 ---
 
@@ -60,7 +60,7 @@ Todo o código-fonte, tratamento dos dados, cálculos estatísticos e visualiza�
 
 ## 📄 Relatório Executivo da Auditoria
 
-Os resultados consolidados da auditoria operacional e estatística estão reunidos no documento **[Relatorio_Executivo_Auditoria.md](Relatorio_Executivo_Auditoria.md)**, estruturado para apoiar decisões técnicas e gerenciais:
+Os resultados consolidados da auditoria operacional e estatística estão reunidos no documento **[Relatorio_Executivo_Auditoria.md](relatorio/Relatorio_Executivo_Auditoria.md)**, estruturado para apoiar decisões técnicas e gerenciais:
 
 - **Sumário Executivo:** Síntese dos principais achados de qualidade da água, impacto da visitação e direcionamentos prioritários.
 - **Diagnóstico Numérico:** Estatística descritiva, faixas seguras do cadastro técnico, matrizes de correlação e covariância.
