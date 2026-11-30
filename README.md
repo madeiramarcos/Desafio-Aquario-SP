@@ -1,7 +1,7 @@
 # Monitoramento e Diagnóstico Estatístico - Aquário Municipal de SP
 
 Neste repositório está contido um notebook python e suas análises são resultados de uma atividade prática baseada em uma **simulação de intranet operacional** do Aquário Municipal de São Paulo, disponível em:
-🔗 [Intranet - Aquário Municipal de SP](https://chiavinik.github.io/case-aquario-dados/intranet.html)
+🔗 [AquaSys 2.0](https://chiavinik.github.io/case-aquario-dados/intranet.html)
 
 ### 🖥️ Interface do Sistema (AquaSys 2.0)
 Para contextualização do ambiente operacional simulado, a tela inicial da intranet corporativa utilizada como base para este projeto está ilustrada abaixo:
