@@ -96,7 +96,7 @@ A matriz evidencia uma forte associação inversa entre temperatura e oxigênio 
 
 ![Temperatura x Oxigênio: tanque dos tubarões](figura_2_temperatura_oxigenio.png)
 
-*Fonte: dados e linha de regressão OLS do gráfico Plotly armazenado no notebook.*
+*Fonte: gráfico original renderizado no notebook (Plotly).*
 
 A tendência negativa acompanha 56 medições abaixo de $6,0\text{ mg/L}$ (15,56%). A temperatura variou de $23,86$ a $27,40\text{ }^\circ\text{C}$, com 59 medições acima de $25,5\text{ }^\circ\text{C}$ e nenhuma abaixo de $23\text{ }^\circ\text{C}$. A concentração mínima de oxigênio foi de $4,51\text{ mg/L}$. A associação indica risco de hipóxia, mas não comprova falha do sistema de refrigeração.
 
@@ -106,7 +106,7 @@ A tendência negativa acompanha 56 medições abaixo de $6,0\text{ mg/L}$ (15,56
 
 ![Impacto de Visitantes no Ruído por Dia (Excluindo Feriados) vs. Feriados Isolados](figura_3_ruido_dia_barra_linha.png)
 
-*Fonte: gráfico refinado do notebook segregando dias sem feriado e feriados isolados.*
+*Fonte: gráfico original renderizado no notebook (Plotly).*
 
 A segregação entre dias sem feriado e feriados isolados evidencia que os picos de movimentação e pressão sonora não se restringem apenas aos finais de semana. Nos dias úteis sem feriado (segunda a sexta-feira), a média diária de visitantes permanece baixa e estável (abaixo de ~1.100 visitantes), com nível de ruído médio contido (em torno de ~48–50 dB). Aos sábados e domingos sem feriado, o fluxo sobe expressivamente (acima de ~4.100 visitantes), acompanhado por elevação do ruído médio para a faixa de ~73–75 dB. Já nos **feriados isolados**, observa-se o maior patamar de visitação do recorte (próximo de ~4.800 visitantes) e o pico de ruído médio (cerca de ~80 dB), reforçando a necessidade de dimensionar o controle de fluxo e a mitigação acústica também para datas de feriado, além dos finais de semana.
 
@@ -116,7 +116,7 @@ A segregação entre dias sem feriado e feriados isolados evidencia que os picos
 
 ![Distribuição de oxigênio dissolvido por recinto](figura_4_boxplot_oxigenio_revisado_final.png)
 
-*Fonte: valores do boxplot original. Linhas tracejadas indicam os mínimos individuais do cadastro técnico.*
+*Fonte: gráfico original renderizado no notebook (Plotly).*
 
 O boxplot permite comparar as distribuições entre ambientes, respeitando os limites biológicos próprios de cada tanque. Recife apresenta a maior frequência de medições abaixo do mínimo (21,67%), seguido por Tubarão (15,56%), Amazônia (13,33%) e Pinguim (3,89%). Recomenda-se priorizar Recife e Tubarão, sem excluir os demais.
 
