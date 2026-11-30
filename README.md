@@ -1,10 +1,20 @@
-# Monitoramento e Diagnóstico Estatístico - Aquário Municipal de SP
+# 🦈 Monitoramento e Diagnóstico Estatístico - Aquário Municipal de SP
 
-Neste repositório está contido um notebook Python e suas análises são resultados de uma atividade prática desenvolvida a partir do repositório base **[case-aquario-dados](https://github.com/ChiaviniK/case-aquario-dados)**, que simula uma **intranet operacional** do Aquário Municipal de São Paulo, disponível em:
-🔗 [AquaSys 2.0](https://chiavinik.github.io/case-aquario-dados/intranet.html)
+**Estudo de caso acadêmico simulado** · Ciência de Dados · Python · Pandas · Estatística
+
+Projeto educacional desenvolvido com base no material do **Prof. Luyz Chiavini** disponível em **[case-aquario-dados](https://github.com/ChiaviniK/case-aquario-dados)**.
+Está incluído na atividade uma *simulação de intranet operacional* do Aquário Municipal de São Paulo, disponível em: **[AquaSys 2.0](https://chiavinik.github.io/case-aquario-dados/intranet.html)**
+
+A análise investiga as relações entre temperatura da água, oxigênio dissolvido, amônia, ruído, visitação e ocorrências veterinárias em quatro recintos aquáticos.
+
+> **Importante:** esta é uma simulação didática. Não se trata de auditoria realizada para um aquário real.
 
 ### 🖥️ Interface do Sistema (AquaSys 2.0)
 Para contextualização do ambiente operacional simulado, a tela inicial da intranet corporativa utilizada como base para este projeto está ilustrada abaixo:
+
+**Para realizar o acesso inicial utlize:**  
+**Usuário**: audit.dados  
+**Senha**: pandas2026  
 
 ![Interface AquaSys 2.0](Aquasys2_tela_inicial.png)
 
@@ -24,7 +34,7 @@ O objetivo principal deste projeto é cruzar dados operacionais de visitação e
 
 Todo o código-fonte, tratamento dos dados, cálculos estatísticos e visualizações interativas podem ser acessados e executados diretamente no notebook do projeto:
 
-- 🔗 **[Abrir Notebook no Google Colab](Desafio_Aquario_SP.ipynb)**
+- 🔗 **[Visualizar o notebook neste repositório](Desafio_Aquario_SP.ipynb)**
 - **Conteúdo do Notebook:** Extração e limpeza das bases operacionais, verificação de limites biológicos por recinto, matrizes de correlação, regressões lineares e geração dos gráficos analíticos.
 
 ## 🚀 O que foi desenvolvido neste Notebook
