@@ -1,4 +1,4 @@
-# 🦈 Monitoramento e Diagnóstico Estatístico - Aquário Municipal de SP
+# 🐠 Monitoramento e Diagnóstico Estatístico - Aquário Municipal de SP
 
 **Estudo de caso acadêmico simulado** · Ciência de Dados · Python · Pandas · Estatística
 
