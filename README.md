@@ -76,7 +76,7 @@ As médias gerais combinam biomas distintos e não devem ser utilizadas como lim
 | **Temperatura $\times$ estresse** | $+0,47$ | Positiva moderada |
 
 > **COVARIÂNCIA E CORRELAÇÃO**  
-> A covariância visitantes $\times$ receita é de aproximadamente 199,43 milhões ($\text{pessoas} \times \text{R\$}$). A correlação normaliza esse valor pelos desvios padrão, tornando-o comparável. Associações não demonstram causalidade isoladamente.
+> A covariância visitantes × receita é de aproximadamente 199,43 milhões (pessoas × R$). A correlação normaliza esse valor pelos desvios padrão, tornando-o comparável. Associações não demonstram causalidade isoladamente.
 
 ---
 
